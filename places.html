@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Places | Namma Ooru Coimbatore</title>
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family: Georgia, 'Times New Roman', serif;
+    background:linear-gradient(120deg,#6a11cb,#c471ed,#f64f59);
+    min-height:100vh;
+}
+
+/* FADE + ZOOM ANIMATION */
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+@keyframes zoomIn{
+    from{transform:scale(0.8); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* NAVBAR */
+.navbar{
+    width:100%;
+    background:rgba(0,0,0,0.85);
+    padding:10px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.5);
+}
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 10%;
+}
+.navbar .logo{
+    color:#ffcc70;
+    font-size:22px;
+    font-weight:bold;
+}
+.navbar .nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+.navbar .nav-links li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+.navbar .nav-links li a:hover{
+    color:#ffd36e;
+    transform:scale(1.1);
+}
+
+/* HEADING */
+.heading-container{
+    text-align:center;
+    color:white;
+    font-size:45px;
+    margin:50px 0 20px;
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:4px solid white;
+    width:20ch;
+    animation:typing 3s steps(20) forwards, blink 0.7s step-end infinite alternate;
+}
+
+@keyframes typing{
+    from{width:0;}
+    to{width:20ch;}
+}
+@keyframes blink{
+    50%{border-color:transparent;}
+}
+
+/* INTRO PARAGRAPH */
+.intro-text{
+    width:70%;
+    margin:0 auto 40px;
+    text-align:center;
+    color:#f5f5f5;
+    font-size:18px;
+    line-height:1.6;
+    animation:fadeUp 1.5s ease forwards;
+}
+
+/* IMAGE GRID */
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    width:80%;
+    margin:0 auto 50px;
+}
+
+.grid-container img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    animation:zoomIn 1.2s ease forwards;
+    transition:transform 0.3s;
+}
+
+.grid-container img:hover{
+    transform:scale(1.1);
+}
+
+/* EXPLORE BUTTON */
+.explore-btn{
+    display:block;
+    width:200px;
+    margin:30px auto;
+    padding:12px 0;
+    text-align:center;
+    background:#ff7a18;
+    color:white;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+.explore-btn:hover{
+    background:#ffb347;
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Namma Ooru</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="culture.html">Culture and food</a></li>
+            </ul>
+    </div>
+</nav>
+
+<!-- HEADING -->
+<div class="heading-container">Explore Coimbatore</div>
+
+<!-- PARAGRAPH -->
+<p class="intro-text">
+Coimbatore, known as the Manchester of South India, is a perfect blend of nature, culture, and modern city life.
+From serene temples and scenic hills to thrilling amusement parks and vibrant streets, the city offers
+memorable experiences for every traveler.
+</p>
+
+<!-- IMAGE GRID -->
+<div class="grid-container">
+    <img src="https://thegenuinetravels.com/wp-content/uploads/2024/07/Coimbatore.webp" alt="Place 1">
+    <img src="https://assets.simplotel.com/simplotel/image/upload/w_5000,h_3750/x_0,y_0,w_5000,h_2810,c_crop,q_80,fl_progressive/w_900,h_506,f_auto,c_fit/black-thunder---water-theme-park/Lucky_Ariel_vttsit" alt="Place 2">
+    <img src="https://tripxl.com/blog/wp-content/uploads/2024/11/Maruthamalai-Temple-Cover-Photo-1.jpg" alt="Place 3">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSclGPjIsHMrkH8-_Ils2n6dmx84fw5dDQ30A&s" alt="Place 4">
+</div>
+
+<!-- EXPLORE BUTTON -->
+<a href="https://www.tamilnadutourism.tn.gov.in/" target="_blank" class="explore-btn">Explore More</a>
+
+</body>
+</html>

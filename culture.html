@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Places | Namma Ooru Coimbatore</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY – earthy gradient */
+body{
+    font-family: Georgia, 'Times New Roman', serif;
+    background:linear-gradient(120deg,#355c3a,#d4a373,#faedcd);
+    min-height:100vh;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+@keyframes zoomIn{
+    from{transform:scale(0.8); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* NAVBAR */
+.navbar{
+    background:rgba(0,0,0,0.85);
+    padding:10px 0;
+}
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 10%;
+}
+.logo{
+    color:#ffd166;
+    font-size:22px;
+    font-weight:bold;
+}
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HEADING */
+.heading-container{
+    text-align:center;
+    color:white;
+    font-size:45px;
+    margin:50px 0 20px;
+}
+
+/* SECTION PARAGRAPHS */
+.section-text{
+    width:70%;
+    margin:20px auto 40px;
+    text-align:center;
+    font-size:18px;
+    line-height:1.6;
+    color:#2f2f2f;
+    animation:fadeUp 1.5s ease forwards;
+}
+
+/* IMAGE ROW */
+.image-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    width:80%;
+    margin:0 auto 30px;
+}
+
+/* IMAGE BOX */
+.image-box{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    animation:zoomIn 1.2s ease forwards;
+}
+
+/* CIRCULAR IMAGE */
+.image-box img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    transition:0.4s;
+}
+.image-box img:hover{
+    transform:scale(1.1);
+}
+
+/* BUTTON */
+.explore-btn{
+    display:block;
+    width:220px;
+    margin:30px auto 60px;
+    padding:12px 0;
+    background:#bc6c25;
+    color:white;
+    text-align:center;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+.explore-btn:hover{
+    background:#dda15e;
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Namma Ooru</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="culture.html">Culture & Food</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HEADING -->
+<div class="heading-container">Explore Coimbatore</div>
+
+<!-- CULTURE PARAGRAPH -->
+<p class="section-text">
+Coimbatore culture reflects the rich Kongu heritage, traditional temples,
+classical music, festivals and age-old customs that define the soul of the city.
+The warmth of the people and simplicity of life make it truly special.
+</p>
+
+<!-- CULTURE IMAGES -->
+<div class="image-row">
+    <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF_MPk594xzr9tX4LgCkyNxLqJSvhw1uhq7Q&s">
+    </div>
+    <div class="image-box">
+        <img src="https://i.ytimg.com/vi/qkGZf8Gng_U/maxresdefault.jpg">
+    </div>
+    <div class="image-box">
+        <img src="https://kovaikulangal.org/wp-content/uploads/2024/02/F708h97aUAAi9sv.jpg">
+    </div>
+</div>
+
+<a href="#" class="explore-btn">Explore Culture</a>
+
+<!-- FOOD PARAGRAPH -->
+<p class="section-text">
+Kongu cuisine is known for its authentic flavors, simple ingredients and
+traditional cooking methods. From Kola Urundai to Arisi Paruppu Sadham,
+every dish carries the taste of tradition.
+</p>
+
+<!-- FOOD IMAGES -->
+<div class="image-row">
+    <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYDgwsVwGyCGfMCEENVu9J9oWLwtYTwAD3-A&s">
+    </div>
+    <div class="image-box">
+        <img src="https://www.subbuskitchen.com/wp-content/uploads/2021/06/arisi-paruppu-sadam_web1.jpg">
+    </div>
+    <div class="image-box">
+        <img src="https://i.ytimg.com/vi/VkmiO1nV5T4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB6YrJG9FWZSsGE-37xvAEh1MqQkg">
+    </div>
+</div>
+
+<a href="#" class="explore-btn">Explore Kongu Foods</a>
+
+</body>
+</html>
